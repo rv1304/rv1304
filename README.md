@@ -1,374 +1,398 @@
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raghav Vashisht — Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;family=Orbitron:wght@600;800&amp;display=swap" rel="stylesheet">
+<style>
+  :root {
+    --canvas: #08080b;
+    --surface: #0e0e12;
+    --surface-2: #131318;
+    --line: rgba(255,255,255,0.08);
+    --line-strong: rgba(255,255,255,0.16);
+    --text: #f4f4f5;
+    --dim: #a1a1aa;
+    --mute: #6b6b74;
+    --accent: #4f8dff;
+    --accent-bright: #7da9ff;
+    --accent-dim: rgba(79,141,255,0.14);
+    --mono: "JetBrains Mono", monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--canvas);
+    color: var(--text);
+    font-family: "Inter", system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; height: auto; display: inline-block; }
+  a { color: var(--accent-bright); text-decoration: none; }
+  ::selection { background: var(--accent-dim); }
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: var(--canvas); }
+  ::-webkit-scrollbar-thumb { background: #26262e; border-radius: 6px; border: 2px solid var(--canvas); }
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Welcome%20to%20my%20Digital%20Universe&fontSize=32&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Where%20Innovation%20Meets%20Excellence&descAlignY=55&descSize=16"/>
-</div>
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 clamp(16px, 4vw, 32px); }
+  .glow {
+    position: fixed; border-radius: 50%; filter: blur(100px);
+    opacity: 0.4; pointer-events: none; z-index: 0;
+    background: radial-gradient(circle, var(--accent) 0%, transparent 70%);
+  }
+  section { position: relative; z-index: 1; }
 
-<div align="center">
-  <img 
-    src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=800&height=150&lines=Hi+%F0%9F%91%8B%2C+I'm+Raghav+Vashisht;Innovative+CS+Student;Hackathon+Leader+%7C+AI+Enthusiast" 
-    alt="Typing Animation"
-  />
-</div>
+  /* hero */
+  .hero { text-align: center; padding: clamp(48px, 10vh, 90px) 0 40px; }
+  .hero .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--accent-bright); border: 1px solid var(--line-strong); background: var(--surface);
+    padding: 6px 14px; border-radius: 999px; margin-bottom: 26px;
+  }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-dim); }
+  .hero h1 {
+    font-family: "Orbitron", sans-serif; font-weight: 800;
+    font-size: clamp(2.2rem, 1.2rem + 5vw, 4.5rem); line-height: 1.02; letter-spacing: -0.01em;
+  }
+  .hero h1 .accent { color: var(--accent); }
+  .hero .sub { margin-top: 14px; color: var(--dim); font-size: clamp(1rem, 0.9rem + 0.6vw, 1.3rem); }
+  .stat-badges { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Dark" />
-</div>
+  .divider { height: 1px; background: var(--line); margin: 8px 0; border: 0; }
 
-<!-- Enhanced Stats Row -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rv1304&label=Profile%20Views&color=00d9ff&style=for-the-badge&labelColor=0a0a0a" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/rv1304?label=Followers&style=for-the-badge&color=00d9ff&labelColor=0a0a0a&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/badge/Focus-AI%20%26%20Innovation-00d9ff?style=for-the-badge&labelColor=0a0a0a&logo=artificial-intelligence" alt="Focus" />
-</p>
+  /* section head */
+  .shead { display: flex; align-items: center; gap: 12px; margin: 64px 0 28px; }
+  .shead .num { font-family: var(--mono); font-size: 12px; color: var(--accent); }
+  .shead h2 { font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.3rem); font-weight: 600; letter-spacing: -0.02em; }
+  .shead .rule { flex: 1; height: 1px; background: var(--line); }
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-</div>
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    transition: border-color .3s, transform .3s, background .3s;
+  }
+  .card:hover { border-color: var(--line-strong); background: var(--surface-2); transform: translateY(-3px); }
 
----
+  .about { display: grid; grid-template-columns: 1.4fr 1fr; gap: 32px; align-items: center; }
+  .about ul { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 6px; }
+  .about li { color: var(--dim); }
+  .about li b { color: var(--text); }
+  .about .gif { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  @media (max-width: 720px) { .about { grid-template-columns: 1fr; } .about .gif { order: -1; } }
 
-## 🌟 About Me
+  .subhead { font-family: var(--mono); text-transform: uppercase; letter-spacing: 0.1em; font-size: 12px; color: var(--accent-bright); margin: 22px 0 12px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .skillicons { text-align: center; margin-top: 26px; }
 
-<picture>
-  <source media="(max-width: 768px)" srcset="">
-  <img align="right" alt="Coding Cat" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" style="border-radius: 15px; margin: 10px;">
-</picture>
+  .proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  @media (max-width: 720px) { .proj-grid { grid-template-columns: 1fr; } }
+  .proj { overflow: hidden; display: flex; flex-direction: column; }
+  .proj .thumb { aspect-ratio: 16/10; overflow: hidden; background: var(--surface-2); }
+  .proj .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .proj .body { padding: 18px 20px 20px; }
+  .proj h3 { font-size: 1.15rem; display: flex; align-items: center; gap: 8px; }
+  .proj .tag { display: inline-block; font-family: var(--mono); font-size: 11px; color: var(--accent-bright); background: var(--accent-dim); padding: 2px 8px; border-radius: 6px; margin: 8px 0; }
+  .proj p { color: var(--dim); font-size: 0.9rem; margin-top: 6px; }
+  .proj .stack { font-family: var(--mono); font-size: 11px; color: var(--mute); margin-top: 12px; }
+  .proj .links { margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap; }
 
-🎓 **Computer Science Student** at **Chitkara University** (Class of 2027, CGPA: **8.7**)  
-🚀 **Chief Secretary** at **Bits 'N' Bytes Tech Club**  
-🏆 **15+ Hackathons Led** with multiple championship victories  
-🤖 **AI & Blockchain Pioneer** crafting tomorrow's solutions  
+  table.data { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
+  table.data th, table.data td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+  table.data th { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); font-weight: 500; }
+  table.data td b { color: var(--text); }
+  table.data tr:hover td { background: var(--surface); }
+  .tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 14px; }
 
-### 🎯 Current Mission Statement
-- 🔭 **Developing**: AI-driven safety systems & collaborative healthcare platforms
-- 🌱 **Mastering**: Advanced Machine Learning, Web3 technologies, and Cloud Architecture  
-- 👯 **Seeking**: Collaboration on revolutionary AI projects and blockchain innovations
-- 💡 **Philosophy**: Transform complex problems into elegant, impactful solutions
-- ⚡ **Superpower**: Turning caffeine into code and dreams into deployable systems
+  .impact { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 22px; }
+  @media (max-width: 640px) { .impact { grid-template-columns: repeat(2, 1fr); } }
+  .impact .cell { padding: 22px 16px; text-align: center; }
+  .impact .n { font-family: "Orbitron", sans-serif; font-size: 1.9rem; font-weight: 800; color: var(--accent); }
+  .impact .l { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--mute); margin-top: 6px; }
 
-<div align="center" style="margin: 30px 0;">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="120">
-</div>
+  .center { text-align: center; }
+  .stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+  @media (max-width: 720px) { .stats-row { grid-template-columns: 1fr; } }
+  .full-img { width: 100%; border-radius: 14px; border: 1px solid var(--line); overflow: hidden; }
 
----
+  .connect { text-align: center; }
+  .connect p.lead { max-width: 60ch; margin: 0 auto 22px; color: var(--dim); }
+  .connect .badges { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .collab { max-width: 60ch; margin: 26px auto 0; }
+  .collab ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+  .collab li { font-family: var(--mono); font-size: 12px; color: var(--dim); border: 1px solid var(--line); padding: 6px 12px; border-radius: 999px; }
 
-## 🛠️ Tech Arsenal & Expertise
+  footer { text-align: center; padding: 70px 0 50px; }
+  footer .snake { margin-top: 30px; }
+  .foot-note { font-family: var(--mono); font-size: 12px; color: var(--mute); margin-top: 20px; }
+</style>
+</head>
+<body>
+<div class="glow" style="width:520px;height:520px;top:-140px;left:50%;transform:translateX(-50%)"></div>
 
-<div align="center">
+<!-- HERO -->
+<section class="hero wrap">
+  <span class="badge"><span class="dot"></span> Java Software Engineer · Bajaj Finserv Health</span>
+  <h1>Hi 👋, I'm <span class="accent">Raghav Vashisht</span></h1>
+  <p class="sub">Java Backend Engineer · Hackathon Leader · AI Enthusiast</p>
+  <img style="margin-top:26px;max-width:760px;width:100%" src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;size=24&amp;duration=2500&amp;pause=1000&amp;color=4F8DFF&amp;center=true&amp;vCenter=true&amp;multiline=true&amp;width=760&amp;height=120&amp;lines=Building+tomorrow's+solutions;AI+%7C+Blockchain+%7C+Full-Stack;Turning+ideas+into+deployable+systems" alt="Typing">
+  <div class="stat-badges">
+    <img src="https://komarev.com/ghpvc/?username=rv1304&amp;label=Profile%20Views&amp;color=4f8dff&amp;style=for-the-badge&amp;labelColor=0a0a0a" alt="Views">
+    <img src="https://img.shields.io/github/followers/rv1304?label=Followers&amp;style=for-the-badge&amp;color=4f8dff&amp;labelColor=0a0a0a&amp;logo=github" alt="Followers">
+    <img src="https://img.shields.io/badge/Focus-AI%20%26%20Innovation-4f8dff?style=for-the-badge&amp;labelColor=0a0a0a" alt="Focus">
+  </div>
+</section>
 
-### 🎨 **Frontend Mastery**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<!-- ABOUT -->
+<section class="wrap">
+  <div class="shead"><span class="num">01</span><h2>About Me</h2><span class="rule"></span></div>
+  <div class="about">
+    <div>
+      <ul>
+        <li>💼 <b>Java Software Engineer Intern</b> at <b>Bajaj Finserv Health</b> — scalable backend infra</li>
+        <li>🎓 <b>CS @ Chitkara University</b> (2027, CGPA <b>9.15</b>) — UCA Elite Cohort, top 3%</li>
+        <li>🚀 <b>President</b> at <b>Bits 'N' Bytes Tech Club</b> — leading 80+ members</li>
+        <li>🏆 <b>15+ Hackathons Led</b> · 730+ LeetCode solved, global rank 80k</li>
+      </ul>
+      <div class="subhead">Current mission</div>
+      <ul>
+        <li>🔭 Building production Java with Spring Boot, microservices, Kafka &amp; Kubernetes</li>
+        <li>🌱 Deep in distributed systems, concurrency, caching, and observability (OTel)</li>
+        <li>👯 Open to collaboration on backend, AI safety &amp; blockchain projects</li>
+        <li>💡 Philosophy: turn complex problems into elegant, correct-under-load solutions</li>
+        <li>⚡ Superpower: turning caffeine into thread-safe, deployable systems</li>
+      </ul>
+    </div>
+    <div class="gif">
+      <img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Coding" style="width:100%">
+    </div>
+  </div>
+</section>
 
-### ⚡ **Backend Excellence**
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+<!-- TECH -->
+<section class="wrap">
+  <div class="shead"><span class="num">02</span><h2>Tech Arsenal</h2><span class="rule"></span></div>
 
-### 🤖 **AI & Machine Learning**
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
+  <div class="subhead">Frontend</div>
+  <div class="chips">
+    <img src="https://img.shields.io/badge/React-0a0a0a?style=for-the-badge&amp;logo=react&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Next.js-0a0a0a?style=for-the-badge&amp;logo=next.js&amp;logoColor=white">
+    <img src="https://img.shields.io/badge/Flutter-0a0a0a?style=for-the-badge&amp;logo=flutter&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/TypeScript-0a0a0a?style=for-the-badge&amp;logo=typescript&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Tailwind-0a0a0a?style=for-the-badge&amp;logo=tailwind-css&amp;logoColor=4f8dff">
+  </div>
 
-### ⛓️ **Blockchain & Web3**
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white)
-![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white)
+  <div class="subhead">Backend &amp; Systems</div>
+  <div class="chips">
+    <img src="https://img.shields.io/badge/Java-0a0a0a?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+    <img src="https://img.shields.io/badge/Spring_Boot-0a0a0a?style=for-the-badge&amp;logo=springboot&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Apache_Kafka-0a0a0a?style=for-the-badge&amp;logo=apachekafka&amp;logoColor=white">
+    <img src="https://img.shields.io/badge/Redis-0a0a0a?style=for-the-badge&amp;logo=redis&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/PostgreSQL-0a0a0a?style=for-the-badge&amp;logo=postgresql&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Node.js-0a0a0a?style=for-the-badge&amp;logo=node.js&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/FastAPI-0a0a0a?style=for-the-badge&amp;logo=fastapi&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/MongoDB-0a0a0a?style=for-the-badge&amp;logo=mongodb&amp;logoColor=4f8dff">
+  </div>
 
-### 🔧 **DevOps & Tools**
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
+  <div class="subhead">AI &amp; Machine Learning</div>
+  <div class="chips">
+    <img src="https://img.shields.io/badge/TensorFlow-0a0a0a?style=for-the-badge&amp;logo=tensorflow&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/PyTorch-0a0a0a?style=for-the-badge&amp;logo=pytorch&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/OpenCV-0a0a0a?style=for-the-badge&amp;logo=opencv&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/scikit--learn-0a0a0a?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Pandas-0a0a0a?style=for-the-badge&amp;logo=pandas&amp;logoColor=4f8dff">
+  </div>
 
-</div>
+  <div class="subhead">Blockchain &amp; Web3</div>
+  <div class="chips">
+    <img src="https://img.shields.io/badge/Solidity-0a0a0a?style=for-the-badge&amp;logo=solidity&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/web3.js-0a0a0a?style=for-the-badge&amp;logo=web3.js&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Ethereum-0a0a0a?style=for-the-badge&amp;logo=ethereum&amp;logoColor=4f8dff">
+  </div>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,python,tensorflow,solidity,mongodb,flutter,fastapi,docker,aws,git&perline=6" alt="Skills Animation" style="border-radius: 10px;"/>
-</div>
+  <div class="subhead">DevOps &amp; Tools</div>
+  <div class="chips">
+    <img src="https://img.shields.io/badge/Git-0a0a0a?style=for-the-badge&amp;logo=git&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Docker-0a0a0a?style=for-the-badge&amp;logo=docker&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/AWS-0a0a0a?style=for-the-badge&amp;logo=amazon-aws&amp;logoColor=4f8dff">
+    <img src="https://img.shields.io/badge/Vercel-0a0a0a?style=for-the-badge&amp;logo=vercel&amp;logoColor=white">
+  </div>
 
----
+  <div class="skillicons">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,python,tensorflow,solidity,mongodb,flutter,fastapi,docker,aws,git&amp;perline=6" alt="Skills">
+  </div>
+</section>
 
-
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="120">
-</div>
-
-# 🚀 Featured Projects
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <img src="https://raghavashisht13.vercel.app/images/joget.png" width="100%" alt="SafeCampus AI"/>
-          <br><br>
-          <h3>🛡️ SafeCampus AI</h3>
-          <p><strong>AI-Powered Campus Safety Revolution</strong></p>
-          <p>
-            🥉 2nd Runner-Up at Joget Codeless Hackathon 2024<br>
-            🔍 Real-time violence detection using <code>YOLOv8</code><br>
-            📊 Automated evidence logging & alert system<br>
-            🚀 Impact: Enhanced campus security for 1000+ students
-          </p>
-          <p><strong>Tech Stack:</strong> FastAPI, OpenCV, YOLOv8, Python</p>
-          <p>
-            <a href="your-demo-link">
-              <img src="https://img.shields.io/badge/🎥_Demo-Watch_Now-FF6B6B?style=flat-square" alt="Demo"/>
-            </a>
-          </p>
+<!-- PROJECTS -->
+<section class="wrap">
+  <div class="shead"><span class="num">03</span><h2>Featured Projects</h2><span class="rule"></span></div>
+  <div class="proj-grid">
+    <article class="card proj">
+      <div class="thumb" style="display:flex;flex-direction:column;justify-content:center;padding:0 22px;background:linear-gradient(135deg,var(--surface-2),var(--surface))">
+        <div style="font-family:var(--mono);font-size:12px;color:var(--accent-bright)">~/mediconnect</div>
+        <div style="font-family:var(--mono);font-size:11px;line-height:1.7;color:var(--mute);margin-top:8px">
+          <span style="color:var(--dim)">@RestController</span><br>
+          class AppointmentApi {<br>
+          &nbsp;&nbsp;<span style="color:var(--accent)">@Version</span> // optimistic lock<br>
+          }
         </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <img src="https://raghavashisht13.vercel.app/images/hospintel-screenshot.png" width="100%" alt="HospIntel"/>
-          <br><br>
-          <h3>🏥 HospIntel</h3>
-          <p><strong>Secure AI Healthcare Collaboration</strong></p>
-          <p>
-            🤖 Hospital AI model collaboration platform<br>
-            🔒 Disease detection without data sharing<br>
-            ⛓️ Blockchain-secured data integrity<br>
-            💡 Privacy-preserving federated learning
-          </p>
-          <p><strong>Tech Stack:</strong> FastAPI, TensorFlow, Blockchain</p>
-          <p>
-            <a href="https://github.com/SaayraPoswal25/HackIndia-Spark-7-2025-Syntax-Squad">
-              <img src="https://img.shields.io/badge/💻_Code-GitHub-181717?style=flat-square&logo=github" alt="GitHub"/>
-            </a>
-          </p>
+      </div>
+      <div class="body">
+        <h3>⚙️ MediConnect</h3>
+        <span class="tag">◆ Featured · Java 17 backend</span>
+        <p>Production healthcare API — Spring Boot 3.x, JWT + RBAC, thread-safe scheduling via optimistic locking (@Version) to kill race conditions under concurrency.</p>
+        <div class="stack">Java 17 · Spring Boot · PostgreSQL · JWT</div>
+        <div class="links"><a href="https://github.com/rv1304/mediConnect"><img src="https://img.shields.io/badge/Code-GitHub-0a0a0a?style=flat-square&amp;logo=github&amp;logoColor=4f8dff"></a></div>
+      </div>
+    </article>
+
+    <article class="card proj">
+      <div class="thumb"><img src="https://raghavashisht13.vercel.app/images/joget.png" alt="SafeCampus AI"></div>
+      <div class="body">
+        <h3>🛡️ SafeCampus AI</h3>
+        <span class="tag">◆ 2nd Runner-Up · Joget Codeless 2024</span>
+        <p>Real-time violence detection with <code>YOLOv8</code>, automated evidence logging &amp; alerts. Enhanced safety for 1000+ students.</p>
+        <div class="stack">FastAPI · OpenCV · YOLOv8 · Python</div>
+        <div class="links"><img src="https://img.shields.io/badge/Demo-Watch-4f8dff?style=flat-square&amp;labelColor=0a0a0a"></div>
+      </div>
+    </article>
+
+    <article class="card proj">
+      <div class="thumb"><img src="https://raghavashisht13.vercel.app/images/hospintel-screenshot.png" alt="HospIntel"></div>
+      <div class="body">
+        <h3>🏥 HospIntel</h3>
+        <span class="tag">Privacy-preserving healthcare AI</span>
+        <p>Hospital AI collaboration platform — disease detection without data sharing, blockchain-secured, federated learning.</p>
+        <div class="stack">FastAPI · TensorFlow · Blockchain</div>
+        <div class="links"><a href="https://github.com/SaayraPoswal25/HackIndia-Spark-7-2025-Syntax-Squad"><img src="https://img.shields.io/badge/Code-GitHub-0a0a0a?style=flat-square&amp;logo=github&amp;logoColor=4f8dff"></a></div>
+      </div>
+    </article>
+
+    <article class="card proj">
+      <div class="thumb"><img src="https://raghavashisht13.vercel.app/images/eventx-screenshot.png" alt="EventX"></div>
+      <div class="body">
+        <h3>🎉 EventX</h3>
+        <span class="tag">Blockchain event ecosystem</span>
+        <p>Transparent college event registration, smart-contract sponsorships, decentralized management for 50+ colleges.</p>
+        <div class="stack">React · Solidity · Node.js · Web3</div>
+        <div class="links">
+          <a href="https://uit-event-management-4.onrender.com"><img src="https://img.shields.io/badge/Live-Visit-4f8dff?style=flat-square&amp;labelColor=0a0a0a"></a>
+          <a href="https://github.com/rv1304/uiet-event-management"><img src="https://img.shields.io/badge/Code-GitHub-0a0a0a?style=flat-square&amp;logo=github&amp;logoColor=4f8dff"></a>
         </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <img src="https://raghavashisht13.vercel.app/images/eventx-screenshot.png" width="100%" alt="EventX"/>
-          <br><br>
-          <h3>🎉 EventX</h3>
-          <p><strong>Blockchain Event Ecosystem</strong></p>
-          <p>
-            🎓 Transparent college event registrations<br>
-            💰 Smart contract-based sponsorship handling<br>
-            🌐 Decentralized event management platform<br>
-            🎯 Impact: Streamlined events for 50+ colleges
-          </p>
-          <p><strong>Tech Stack:</strong> React, Solidity, Node.js, Web3</p>
-          <p>
-            <a href="https://uit-event-management-4.onrender.com">
-              <img src="https://img.shields.io/badge/🌐_Live-Visit_Site-4FC08D?style=flat-square" alt="Live Site"/>
-            </a>
-            <a href="https://github.com/rv1304/uiet-event-management">
-              <img src="https://img.shields.io/badge/💻_Code-GitHub-181717?style=flat-square" alt="GitHub"/>
-            </a>
-          </p>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <img src="https://raghavashisht13.vercel.app/images/n.jpeg" width="100%" alt="NIRBHAYA"/>
-          <br><br>
-          <h3>📱 NIRBHAYA Women Safety</h3>
-          <p><strong>AI-Powered Security Mobile App</strong></p>
-          <p>
-            🚨 Emergency alerts & voice-activated threat detection<br>
-            📍 Real-time location sharing with trusted contacts<br>
-            🤖 AI-powered danger recognition system<br>
-            🛡️ Mission: Empowering women's safety nationwide
-          </p>
-          <p><strong>Tech Stack:</strong> React Native, Twilio API, AI/ML</p>
-          <p>
-            <a href="your-video-link">
-              <img src="https://img.shields.io/badge/🎥_Demo-Watch_Now-FF6B6B?style=flat-square" alt="Demo"/>
-            </a>
-          </p>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top">
-        <div align="center">
-          <img src="https://raghavashisht13.vercel.app/images/sharma-associates-screenshot.png" width="100%" alt="Sharma Associates"/>
-          <br><br>
-          <h3>🌐 Sharma Associates</h3>
-          <p><strong>Professional Corporate Website</strong></p>
-          <p>
-            🏢 Complete corporate web solution<br>
-            📱 Responsive design & modern UX<br>
-            ⚡ Next.js powered performance optimization<br>
-            💼 Client Success: Enhanced online presence
-          </p>
-          <p><strong>Tech Stack:</strong> Next.js, Tailwind CSS, Vercel</p>
-          <p>
-            <a href="https://sharma-associates.vercel.app">
-              <img src="https://img.shields.io/badge/🌐_Live-Visit_Site-4FC08D?style=flat-square" alt="Live Site"/>
-            </a>
-          </p>
-        </div>
-      </td>
-      <td width="50%" valign="top">
-        <div align="center">
-          <img src="https://raghavashisht13.vercel.app/images/q.png" width="100%" alt="Quiz for All"/>
-          <br><br>
-          <h3>🧠 Quiz for All</h3>
-          <p><strong>Interactive Learning Platform</strong></p>
-          <p>
-            📚 PDF MCQs transformed into engaging quizzes<br>
-            🎯 Exam-like experience with instant feedback<br>
-            📊 Progress tracking & performance analytics<br>
-            🎓 Impact: Revolutionized learning for 500+ students
-          </p>
-          <p><strong>Tech Stack:</strong> React, Node.js, MongoDB</p>
-          <p>
-            <a href="https://quiz-for-all.onrender.com">
-              <img src="https://img.shields.io/badge/🌐_Live-Try_Now-4FC08D?style=flat-square" alt="Live Site"/>
-            </a>
-          </p>
-        </div>
-      </td>
-    </tr>
-  </table>
-</div>
+      </div>
+    </article>
+
+    <article class="card proj">
+      <div class="thumb"><img src="https://raghavashisht13.vercel.app/images/n.jpeg" alt="NIRBHAYA"></div>
+      <div class="body">
+        <h3>📱 NIRBHAYA</h3>
+        <span class="tag">Women's-safety mobile app</span>
+        <p>Emergency alerts, voice-activated threat detection, real-time location sharing, AI danger recognition.</p>
+        <div class="stack">React Native · Twilio · AI/ML</div>
+        <div class="links"><img src="https://img.shields.io/badge/Demo-Watch-4f8dff?style=flat-square&amp;labelColor=0a0a0a"></div>
+      </div>
+    </article>
+
+    <article class="card proj">
+      <div class="thumb"><img src="https://raghavashisht13.vercel.app/images/sharma-associates-screenshot.png" alt="Sharma Associates"></div>
+      <div class="body">
+        <h3>🌐 Sharma Associates</h3>
+        <span class="tag">Corporate website · freelance</span>
+        <p>Complete corporate web solution — responsive design, modern UX, Next.js performance.</p>
+        <div class="stack">Next.js · Tailwind · Vercel</div>
+        <div class="links"><a href="https://www.sharmaassociates.org.in/"><img src="https://img.shields.io/badge/Live-Visit-4f8dff?style=flat-square&amp;labelColor=0a0a0a"></a></div>
+      </div>
+    </article>
+
+    <article class="card proj">
+      <div class="thumb"><img src="https://raghavashisht13.vercel.app/images/q.png" alt="Quiz for All"></div>
+      <div class="body">
+        <h3>🧠 Quiz for All</h3>
+        <span class="tag">Interactive learning · 500+ students</span>
+        <p>Turns PDF MCQs into engaging quizzes with instant feedback and progress analytics.</p>
+        <div class="stack">React · Node.js · MongoDB</div>
+        <div class="links"><a href="https://quiz-for-all.onrender.com"><img src="https://img.shields.io/badge/Live-Try-4f8dff?style=flat-square&amp;labelColor=0a0a0a"></a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="wrap">
+  <div class="shead"><span class="num">04</span><h2>Achievement Gallery</h2><span class="rule"></span></div>
+  <div class="tbl-wrap">
+    <table class="data">
+      <thead><tr><th>Achievement</th><th>Year</th><th>Impact</th></tr></thead>
+      <tbody>
+        <tr><td><b>🥇 GDG Top 6</b></td><td>2024</td><td>Google Developer Group elite recognition</td></tr>
+        <tr><td><b>👑 President, Bits 'N' Bytes</b></td><td>2025</td><td>Leading 80+ members · events end to end</td></tr>
+        <tr><td><b>🚀 HackIndia 2025 Top 12</b></td><td>2025</td><td>National elite hackathon — top 0.5%</td></tr>
+        <tr><td><b>🥉 Joget Codeless 2nd Runner-Up</b></td><td>2024</td><td>SafeCampus AI innovation</td></tr>
+        <tr><td><b>⭐ HackIndia 2024 Top 24</b></td><td>2024</td><td>Elite performance — national level</td></tr>
+        <tr><td><b>🌟 Tech Abhivyakti 2.0 Top 30</b></td><td>2024</td><td>Top 1.2% from 2500+ entries</td></tr>
+        <tr><td><b>🔥 15+ Hackathons</b></td><td>2023–25</td><td>Multiple top-10 finishes</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="impact">
+    <div class="card cell"><div class="n">730+</div><div class="l">LeetCode solved</div></div>
+    <div class="card cell"><div class="n">15+</div><div class="l">Hackathons led</div></div>
+    <div class="card cell"><div class="n">80+</div><div class="l">Members led</div></div>
+    <div class="card cell"><div class="n">9.15</div><div class="l">CGPA · Chitkara</div></div>
+  </div>
+</section>
+
+<!-- GITHUB ANALYTICS -->
+<section class="wrap">
+  <div class="shead"><span class="num">05</span><h2>GitHub Analytics</h2><span class="rule"></span></div>
+  <div class="full-img center">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=rv1304&amp;theme=react-dark&amp;bg_color=0D1117&amp;color=4f8dff&amp;line=4f8dff&amp;point=ffffff&amp;area=true&amp;hide_border=true&amp;custom_title=Contribution%20Activity" alt="Activity Graph" style="width:100%">
+  </div>
+  <div class="stats-row" style="margin-top:16px">
+    <img class="full-img" src="https://github-readme-stats.vercel.app/api?username=rv1304&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=4f8dff&amp;icon_color=4f8dff&amp;text_color=ffffff" alt="Stats">
+    <img class="full-img" src="https://github-readme-streak-stats.herokuapp.com?user=rv1304&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;stroke=4f8dff&amp;ring=4f8dff&amp;fire=4f8dff&amp;currStreakLabel=ffffff&amp;dates=ffffff" alt="Streak">
+  </div>
+  <div class="center" style="margin-top:16px">
+    <img class="full-img" style="max-width:480px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rv1304&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=4f8dff&amp;text_color=ffffff" alt="Top Languages">
+  </div>
+  <div class="center" style="margin-top:16px">
+    <a href="https://leetcode.com/u/raghavashisht13/"><img class="full-img" style="max-width:520px" src="https://leetcard.jacoblin.cool/raghavashisht13?theme=dark&amp;font=JetBrains%20Mono" alt="LeetCode"></a>
+  </div>
+</section>
+
+<!-- CONNECT -->
+<section class="wrap connect">
+  <div class="shead"><span class="num">06</span><h2>Connect &amp; Collaborate</h2><span class="rule"></span></div>
+  <p class="lead">Let's collaborate on groundbreaking projects — from AI innovations to blockchain solutions. Let's code the future.</p>
+  <div class="badges">
+    <a href="https://drive.google.com/file/d/1ww5Gl9K_DyGqjUMYGoCdwH92klDnqwjH/view?usp=drive_link"><img src="https://img.shields.io/badge/Resume-Download-4f8dff?style=for-the-badge&amp;logo=google-drive&amp;logoColor=white&amp;labelColor=0a0a0a"></a>
+    <a href="https://www.linkedin.com/in/raghav-vashisht13/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a0a0a?style=for-the-badge&amp;logo=linkedin&amp;logoColor=4f8dff"></a>
+    <a href="https://github.com/rv1304"><img src="https://img.shields.io/badge/GitHub-Follow-0a0a0a?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+    <a href="https://leetcode.com/u/raghavashisht13/"><img src="https://img.shields.io/badge/LeetCode-Solve-0a0a0a?style=for-the-badge&amp;logo=leetcode&amp;logoColor=4f8dff"></a>
+  </div>
+  <div class="collab">
+    <div class="subhead center">Open for collaboration on</div>
+    <ul>
+      <li>🤖 AI/ML Projects</li>
+      <li>⛓️ Blockchain &amp; Web3</li>
+      <li>📱 Mobile Apps</li>
+      <li>🌐 Full-Stack Web</li>
+      <li>🚀 Startup Ventures</li>
+    </ul>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="wrap">
+  <img style="max-width:640px;width:100%" src="https://readme-typing-svg.demolab.com?font=Orbitron&amp;size=18&amp;duration=3000&amp;pause=1000&amp;color=4F8DFF&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=50&amp;lines=Thanks+for+exploring+my+universe!;Let's+build+amazing+things+together!;Innovation+never+stops+%E2%80%94+neither+do+I!" alt="Footer">
+  <div class="snake">
+    <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake" style="width:100%;max-width:900px">
+  </div>
+  <div class="foot-note">© 2026 Raghav Vashisht · Chandigarh, India</div>
+</footer>
 
 
-
-<!-- LeetCode Stats Card -->
-<div style="border-radius: 10px; overflow: hidden; border: 1px solid #ccc; padding: 15px; text-align: center;">
-<h3>🖥️ LeetCode Stats</h3>
-<p><strong>All your coding stats in one place</strong></p>
-<a href="https://leetcode.com/u/raghavashisht13/">
-<img src="https://leetcard.jacoblin.cool/raghavashisht13?theme=dark" alt="LeetCode Stats" style="width: 100%; border-radius: 10px;">
-</a>
-<p><em>Click card to visit your profile</em></p>
-</div>
-
-
-
-</div>
-
-## 🏅 Achievement Gallery
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284094-e50ceae2-de86-4dd6-badd-6bc8078ffde8.gif" width="120">
-</div>
-
-### 🌟 **Elite Recognition & Leadership**
-
-| 🏆 **Achievement** | 📅 **Year** | 🎯 **Impact** |
-|:---|:---:|:---|
-| **🥇 GDG Top 6** | 2024 | Google Developer Group Elite Recognition |
-| **👑 Chief Secretary, Bits 'N' Bytes** | 2025 | Leading 200+ Tech Enthusiasts |
-| **🚀 HackIndia 2025 Top 12** | 2025 | National Elite Hackathon - Top 0.5% |
-| **🥉 Joget Codeless 2nd Runner-Up** | 2024 | SafeCampus AI Innovation |
-| **⭐ HackIndia 2024 Top 24** | 2024 | Elite Performance - National Level |
-| **🌟 Tech Abhivyakti 2.0 Top 30** | 2024 | Top 1.2% from 2500+ entries |
-| **🔥 15+ Hackathons Participations** | 2023-2025 | Multiple Top 10 Finish |
-
-### 💫 **Impact Statistics**
-
-<div align="center">
-<table>
-<tr>
-<td align="center">
-<strong>15+</strong><br/>
-Hackathons Led
-</td>
-<td align="center">
-<strong>2500+</strong><br/>
-Competitors Outperformed
-</td>
-<td align="center">
-<strong>200+</strong><br/>
-Tech Enthusiasts Led
-</td>
-<td align="center">
-<strong>8.7</strong><br/>
-CGPA Excellence
-</td>
-</tr>
-</table>
-</div>
-
----
-
-## 📊 GitHub Analytics & Performance
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284136-03988914-d42b-4505-b9bb-09c7c895302f.gif" width="120">
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rv1304&theme=tokyo-night&bg_color=0D1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity%20Graph" width="98%" alt="GitHub Activity Graph" style="border-radius: 15px;"/>
-</div>
-
-<div align="center">
-<table>
-<tr>
-<td>
-<img src="https://github-readme-stats.vercel.app/api?username=rv1304&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d9ff&icon_color=00d9ff&text_color=ffffff&custom_title=GitHub%20Performance%20Stats" alt="GitHub Stats"/>
-</td>
-<td>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=rv1304&theme=tokyonight&hide_border=true&background=0D1117&stroke=00d9ff&ring=00d9ff&fire=00d9ff&currStreakLabel=ffffff&dates=ffffff" alt="GitHub Streak"/>
-</td>
-</tr>
-</table>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rv1304&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00d9ff&text_color=ffffff&custom_title=Most%20Used%20Technologies" alt="Top Languages"/>
-</div>
-
----
-
-## 🤝 Connect & Collaborate
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="120">
-</div>
-
-### 🚀 Ready to Build the Future Together?
-
-Let's collaborate on groundbreaking projects that push the boundaries of technology and create meaningful impact. From AI innovations to blockchain solutions, let's code the future!
-
-<div align="center">
-
-[![Resume](https://img.shields.io/badge/📄_Resume-Download_Now-FF6B6B?style=for-the-badge&logo=google-drive&logoColor=white&labelColor=0a0a0a)](https://drive.google.com/file/d/1ww5Gl9K_DyGqjUMYGoCdwH92klDnqwjH/view?usp=drive_link)
-[![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a)](https://www.linkedin.com/in/raghav-vashisht13/)
-[![GitHub](https://img.shields.io/badge/💻_GitHub-Follow_Journey-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/rv1304)
-[![LeetCode](https://img.shields.io/badge/🧩_LeetCode-Solve_Together-FFA116?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=0a0a0a)](https://leetcode.com/u/raghavashisht13/)
-
-
-</div>
-
-### 🌟 **Open for Collaboration On:**
-- 🤖 AI/ML Projects & Research
-- ⛓️ Blockchain & Web3 Innovation  
-- 📱 Mobile App Development
-- 🌐 Full-Stack Web Applications
-- 🚀 Startup Ventures & Ideas
-
----
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" width="250">
-</div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=50&lines=Thanks+for+exploring+my+digital+universe!;Let's+connect+and+build+amazing+things+together!;Innovation+never+stops%2C+and+neither+do+I!" alt="Footer Typing"/>
-</div>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Snake Animation" style="border-radius: 10px;"/>
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=150&section=footer&text=Thanks%20for%20Visiting!&fontSize=28&fontColor=fff&animation=twinkling&desc=Let's%20innovate%20together%20and%20build%20something%20extraordinary&descSize=14&descAlignY=75"/>
-</div>
+</body></html>
