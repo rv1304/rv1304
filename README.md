@@ -1,23 +1,26 @@
 <div align="center">
-  <h1>Raghav Vashisht</h1>
-  <p>Java Software Engineer Intern @ Bajaj Finserv Health — backend, distributed systems, Spring Boot</p>
-
-  <a href="https://raghavashisht13.vercel.app">Portfolio</a> ·
-  <a href="https://raghavashisht13.vercel.app/writing">Writing</a> ·
-  <a href="https://www.linkedin.com/in/raghav-vashisht13/">LinkedIn</a> ·
-  <a href="https://leetcode.com/u/raghavashisht13/">LeetCode</a> ·
-  <a href="mailto:raghavashisht13@gmail.com">Email</a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080b,100:4f8dff&height=220&section=header&text=Raghav%20Vashisht&fontSize=46&fontColor=f4f4f5&animation=fadeIn&fontAlignY=40&desc=Java%20Software%20Engineer%20Intern%20%C2%B7%20Bajaj%20Finserv%20Health&descAlignY=58&descSize=16&descColor=a1a1aa"/>
 </div>
+
+<p align="center">
+  <a href="https://raghavashisht13.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-raghavashisht13.vercel.app-4f8dff?style=for-the-badge&labelColor=08080b" /></a>
+  <a href="https://raghavashisht13.vercel.app/writing"><img src="https://img.shields.io/badge/WRITING-read-f4f4f5?style=for-the-badge&labelColor=08080b" /></a>
+  <a href="https://www.linkedin.com/in/raghav-vashisht13/"><img src="https://img.shields.io/badge/LINKEDIN-connect-f4f4f5?style=for-the-badge&labelColor=08080b" /></a>
+  <a href="https://leetcode.com/u/raghavashisht13/"><img src="https://img.shields.io/badge/LEETCODE-730%2B_solved-f4f4f5?style=for-the-badge&labelColor=08080b" /></a>
+</p>
+
+<p align="center" style="max-width:640px">
+  I build backend systems that stay correct under concurrency and load.<br/>
+  Java, Spring Boot, microservices, Kafka, Kubernetes — currently shipping production services at Bajaj Finserv Health.
+</p>
 
 <br/>
 
-I build backend systems that stay correct under concurrency and load — Java, Spring Boot, microservices, Kafka, Kubernetes. Currently shipping production services at Bajaj Finserv Health.
+<img width="100%" src="https://raw.githubusercontent.com/rv1304/rv1304/main/.github/divider.svg" alt="" />
 
 ## Focus
-
 - Backend APIs with Spring Boot / Spring Security — auth, RBAC, transactional correctness
-- Concurrency-safe data access (optimistic locking, @Transactional boundaries)
-- Distributed systems: Kafka, Redis, caching, observability (OpenTelemetry)
+- Concurrency-safe data access (optimistic locking, @Transactional boundaries)- Distributed systems: Kafka, Redis, caching, observability (OpenTelemetry)
 - Cloud/infra: Docker, Kubernetes, AWS
 
 ## Selected work
@@ -39,7 +42,9 @@ Notes on backend engineering and distributed systems — [raghavashisht13.vercel
 
 ## Stack
 
-`Java` `Spring Boot` `Spring Security` `PostgreSQL` `Kafka` `Redis` `Docker` `Kubernetes` `AWS` · `React` `Next.js` `TypeScript`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,postgres,docker,kubernetes,aws,react,nextjs,ts&theme=dark&perline=11" alt="Stack" />
+</p>
 
 ## Contact
 
