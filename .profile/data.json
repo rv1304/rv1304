@@ -1,0 +1,578 @@
+{
+ "key": "2b88d203",
+ "stars": 0,
+ "contributions": 177,
+ "repos": 49,
+ "followers": 3,
+ "languages": [
+  [
+   "Python",
+   98243644
+  ],
+  [
+   "Cython",
+   2921048
+  ],
+  [
+   "JavaScript",
+   1116978
+  ],
+  [
+   "HTML",
+   1026137
+  ],
+  [
+   "TypeScript",
+   872268
+  ],
+  [
+   "C",
+   723314
+  ],
+  [
+   "C++",
+   351123
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 4,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 28,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "bruno",
+   "url": "https://github.com/rv1304/bruno",
+   "text": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "-Depression_Severity_Paper",
+   "url": "https://github.com/rv1304/-Depression_Severity_Paper",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "aws-ml",
+   "url": "https://github.com/rv1304/aws-ml",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ProcureIntel",
+   "url": "https://github.com/rv1304/ProcureIntel",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "nest",
+   "url": "https://github.com/rv1304/nest",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "kafka-notes",
+   "url": "https://github.com/rv1304/kafka-notes",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "jarvis",
+   "url": "https://github.com/rv1304/jarvis",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "VitalSync",
+   "url": "https://github.com/rv1304/VitalSync",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "medflow",
+   "url": "https://github.com/rv1304/medflow",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "madhyam",
+   "url": "https://github.com/rv1304/madhyam",
+   "text": "THIS IS A BLOG WEBSITE",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "bajaj-api",
+   "url": "https://github.com/rv1304/bajaj-api",
+   "text": "this is api",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "mediConnect",
+   "url": "https://github.com/rv1304/mediConnect",
+   "text": "This a springboot project",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "ubus",
+   "url": "https://github.com/rv1304/ubus",
+   "text": "this is my project",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "dsa",
+   "url": "https://github.com/rv1304/dsa",
+   "text": "this is a repo where i implement different ds",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "f1",
+   "url": "https://github.com/rv1304/f1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "PathQuest",
+   "url": "https://github.com/rv1304/PathQuest",
+   "text": "Uca eval project 1",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "HackIndia-Wildcard-2025-Syntax-Squad",
+   "url": "https://github.com/rv1304/HackIndia-Wildcard-2025-Syntax-Squad",
+   "text": "This is Git repo for HackIndia Wildcard round",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "WomenSafetyApp",
+   "url": "https://github.com/rv1304/WomenSafetyApp",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "rv1304",
+   "url": "https://github.com/rv1304/rv1304",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "aws-demo",
+   "url": "https://github.com/rv1304/aws-demo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "urban-connect",
+   "url": "https://github.com/rv1304/urban-connect",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Joget-project",
+   "url": "https://github.com/rv1304/Joget-project",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Fusion-Fest-SoulSafe",
+   "url": "https://github.com/rv1304/Fusion-Fest-SoulSafe",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "uiet-event-management",
+   "url": "https://github.com/rv1304/uiet-event-management",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "EJS",
+   "topics": []
+  },
+  {
+   "name": "walmart2",
+   "url": "https://github.com/rv1304/walmart2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "backend111",
+   "url": "https://github.com/rv1304/backend111",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "raghav-icp-project",
+   "url": "https://github.com/rv1304/raghav-icp-project",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Quiz-For-All",
+   "url": "https://github.com/rv1304/Quiz-For-All",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "retro-collectible-hub",
+   "url": "https://github.com/rv1304/retro-collectible-hub",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "WomenSafety",
+   "url": "https://github.com/rv1304/WomenSafety",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "eval2",
+   "url": "https://github.com/rv1304/eval2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "FoodOrderingWebsite",
+   "url": "https://github.com/rv1304/FoodOrderingWebsite",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "To-do",
+   "url": "https://github.com/rv1304/To-do",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "backend",
+   "url": "https://github.com/rv1304/backend",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "social-media-performance-analyzer",
+   "url": "https://github.com/rv1304/social-media-performance-analyzer",
+   "text": "social-media-performance-analyzer",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "notes",
+   "url": "https://github.com/rv1304/notes",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "admin-portal",
+   "url": "https://github.com/rv1304/admin-portal",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "gps-route-finder",
+   "url": "https://github.com/rv1304/gps-route-finder",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "final",
+   "url": "https://github.com/rv1304/final",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Diagnosify",
+   "url": "https://github.com/rv1304/Diagnosify",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "BreakingBug-Frontend",
+   "url": "https://github.com/rv1304/BreakingBug-Frontend",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "SS",
+   "url": "https://github.com/rv1304/SS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Fee2",
+   "url": "https://github.com/rv1304/Fee2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Question",
+   "url": "https://github.com/rv1304/Question",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "NewRepo",
+   "url": "https://github.com/rv1304/NewRepo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "scmproject",
+   "url": "https://github.com/rv1304/scmproject",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "NoteNerd",
+   "url": "https://github.com/rv1304/NoteNerd",
+   "text": "Created with CodeSandbox",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "reactproject1",
+   "url": "https://github.com/rv1304/reactproject1",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "web-dev",
+   "url": "https://github.com/rv1304/web-dev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
