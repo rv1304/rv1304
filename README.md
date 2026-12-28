@@ -1,51 +1,19 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080b,100:4f8dff&height=220&section=header&text=Raghav%20Vashisht&fontSize=46&fontColor=f4f4f5&animation=fadeIn&fontAlignY=40&desc=Java%20Software%20Engineer%20Intern%20%C2%B7%20Bajaj%20Finserv%20Health&descAlignY=58&descSize=16&descColor=a1a1aa"/>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Raghav"></picture>
+
+<a href="https://raghavashisht13.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-1-dark.svg"><img src="assets/social-1-light.svg" width="auto" alt="language"></picture></a>&nbsp;<a href="https://www.linkedin.com/in/raghav-vashisht13/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-2-dark.svg"><img src="assets/social-2-light.svg" width="auto" alt="business_center"></picture></a>&nbsp;<a href="https://leetcode.com/u/raghavashisht13/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-3-dark.svg"><img src="assets/social-3-light.svg" width="auto" alt="leetcode"></picture></a>&nbsp;<a href="https://medium.com/@raghavashisht13"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-4-dark.svg"><img src="assets/social-4-light.svg" width="auto" alt="medium"></picture></a>&nbsp;<a href="mailto:raghavashisht13@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social-5-dark.svg"><img src="assets/social-5-light.svg" width="auto" alt="gmail"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
+
+<a href="https://github.com/rv1304/mediConnect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mediconnect-dark.svg"><img src="assets/project-mediconnect-light.svg" width="49%" alt="mediConnect"></picture></a>&nbsp;<a href="https://github.com/rv1304/Joget-project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-joget-project-dark.svg"><img src="assets/project-joget-project-light.svg" width="49%" alt="Joget-project"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
+
+<a href="https://medium.com/@raghavashisht13"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Read my articles on Medium"></picture></a>&nbsp;&nbsp;<a href="https://medium.com/@raghavashisht13/the-outbox-pattern-204e3f537623"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="The Outbox Pattern"></picture></a>&nbsp;&nbsp;<a href="https://medium.com/@raghavashisht13/kafka-c43986692c74"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-3-dark.svg"><img src="assets/button-3-light.svg" width="auto" alt="Kafka"></picture></a>&nbsp;&nbsp;<a href="https://medium.com/@raghavashisht13/event-driven-architecture-eda-e45e2c861205"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-4-dark.svg"><img src="assets/button-4-light.svg" width="auto" alt="Event-Driven Architecture"></picture></a>&nbsp;&nbsp;<a href="https://medium.com/@raghavashisht13/api-gateway-routing-and-load-balancing-566b35e6ece1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-5-dark.svg"><img src="assets/button-5-light.svg" width="auto" alt="API Gateway: Routing and Load Balancing"></picture></a>
+
+<a href="https://metawka.github.io/expressive-profile/?from=rv1304"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
+
 </div>
-
-<p align="center">
-  <a href="https://raghavashisht13.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-raghavashisht13.vercel.app-4f8dff?style=for-the-badge&labelColor=08080b" /></a>
-  <a href="https://raghavashisht13.vercel.app/writing"><img src="https://img.shields.io/badge/WRITING-read-f4f4f5?style=for-the-badge&labelColor=08080b" /></a>
-  <a href="https://www.linkedin.com/in/raghav-vashisht13/"><img src="https://img.shields.io/badge/LINKEDIN-connect-f4f4f5?style=for-the-badge&labelColor=08080b" /></a>
-  <a href="https://leetcode.com/u/raghavashisht13/"><img src="https://img.shields.io/badge/LEETCODE-730%2B_solved-f4f4f5?style=for-the-badge&labelColor=08080b" /></a>
-</p>
-
-<p align="center" style="max-width:640px">
-  I build backend systems that stay correct under concurrency and load.<br/>
-  Java, Spring Boot, microservices, Kafka, Kubernetes — currently shipping production services at Bajaj Finserv Health.
-</p>
-
-<br/>
-
-<img width="100%" src="https://raw.githubusercontent.com/rv1304/rv1304/main/.github/divider.svg" alt="" />
-
-## Focus
-- Backend APIs with Spring Boot / Spring Security — auth, RBAC, transactional correctness
-- Concurrency-safe data access (optimistic locking, @Transactional boundaries)- Distributed systems: Kafka, Redis, caching, observability (OpenTelemetry)
-- Cloud/infra: Docker, Kubernetes, AWS
-
-## Selected work
-
-**[MediConnect](https://raghavashisht13.vercel.app/projects/mediconnect)** — production healthcare management API. Spring Boot 3.x + Java 17, Spring Security + JWT + RBAC. Thread-safe appointment scheduling via optimistic locking (`@Version`) to eliminate race conditions under concurrent load.
-[source](https://github.com/rv1304/mediConnect)
-
-**[HospIntel](https://github.com/SaayraPoswal25/HackIndia-Spark-7-2025-Syntax-Squad)** — privacy-preserving healthcare system using federated learning; decentralized model training across institutions with no raw data leaving the source.
-
-**[SafeCampus AI](https://github.com/rv1304/Joget-project)** — real-time threat detection on YOLOv8, deque-based frame buffering for low-latency inference, evidence capture only on verified anomalies.
-
-**[EventX](https://github.com/rv1304/uiet-event-management)** — blockchain-based event management for college hackathons; transparent on-chain registration.
-
-More at [raghavashisht13.vercel.app/#projects](https://raghavashisht13.vercel.app/#projects).
-
-## Writing
-
-Notes on backend engineering and distributed systems — [raghavashisht13.vercel.app/writing](https://raghavashisht13.vercel.app/writing) · [Medium](https://medium.com/@raghavashisht13)
-
-## Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,kafka,redis,postgres,docker,kubernetes,aws,react,nextjs,ts&theme=dark&perline=11" alt="Stack" />
-</p>
-
-## Contact
-
-[Portfolio](https://raghavashisht13.vercel.app) · [GitHub](https://github.com/rv1304) · [LinkedIn](https://www.linkedin.com/in/raghav-vashisht13/) · [LeetCode](https://leetcode.com/u/raghavashisht13/) · [GeeksforGeeks](https://auth.geeksforgeeks.org/user/rv1304) · [raghavashisht13@gmail.com](mailto:raghavashisht13@gmail.com)

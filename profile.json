@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "login": "rv1304",
+  "seed": "#5C7CFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "projects",
+    "stack",
+    "wave",
+    "buttons",
+    "stats",
+    "streak"
+  ],
+  "hidden": [
+    "stats",
+    "streak"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Raghav",
+    "subtitle": "I build backend systems that stay correct under concurrency and load",
+    "typing": false,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Pune"
+      },
+      {
+        "icon": "work",
+        "label": "Bajaj Finserv Health"
+      },
+      {
+        "icon": "school",
+        "label": "Chitkara University"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "work",
+        "label": "Java Software Engineer Intern at Bajaj Finserv Health, Integration Layer"
+      },
+      {
+        "icon": "speed",
+        "label": "Cut a partner API's response time from 10s to 2s by making it async"
+      },
+      {
+        "icon": "replay",
+        "label": "Replaced 1.5 days of manual policy reflow with one click, using Kafka"
+      },
+      {
+        "icon": "code",
+        "label": "730+ LeetCode problems solved"
+      },
+      {
+        "icon": "trophy",
+        "label": "Led teams through 20 hackathons, president of an 80+ member tech club"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "database",
+            "label": "SQL"
+          }
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          {
+            "icon": "brand:springboot",
+            "label": "Spring Boot"
+          },
+          {
+            "icon": "brand:springsecurity",
+            "label": "Spring Security"
+          },
+          {
+            "icon": "brand:hibernate",
+            "label": "JPA / Hibernate"
+          },
+          {
+            "icon": "brand:apachekafka",
+            "label": "Kafka"
+          },
+          {
+            "icon": "sync_alt",
+            "label": "Azure Service Bus"
+          },
+          {
+            "icon": "brand:junit5",
+            "label": "JUnit 5"
+          },
+          {
+            "icon": "brand:apachemaven",
+            "label": "Maven"
+          }
+        ]
+      },
+      {
+        "title": "Databases",
+        "items": [
+          {
+            "icon": "brand:postgresql",
+            "label": "PostgreSQL"
+          },
+          {
+            "icon": "brand:mysql",
+            "label": "MySQL"
+          },
+          {
+            "icon": "brand:mongodb",
+            "label": "MongoDB"
+          },
+          {
+            "icon": "brand:redis",
+            "label": "Redis"
+          }
+        ]
+      },
+      {
+        "title": "Cloud and observability",
+        "items": [
+          {
+            "icon": "cloud",
+            "label": "Azure"
+          },
+          {
+            "icon": "cloud",
+            "label": "AWS"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:kubernetes",
+            "label": "Kubernetes"
+          },
+          {
+            "icon": "brand:opentelemetry",
+            "label": "OpenTelemetry"
+          },
+          {
+            "icon": "brand:elasticstack",
+            "label": "ELK"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "mediConnect",
+      "Joget-project"
+    ],
+    "overrides": {
+      "mediConnect": {
+        "text": "Healthcare API with JWT, RBAC and optimistic locking to stop double-booking",
+        "icon": "medical_services"
+      },
+      "Joget-project": {
+        "text": "SafeCampus AI: real-time threat detection built on YOLOv8 and OpenCV",
+        "icon": "videocam"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": false
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "language",
+        "url": "https://raghavashisht13.vercel.app"
+      },
+      {
+        "icon": "business_center",
+        "url": "https://www.linkedin.com/in/raghav-vashisht13/"
+      },
+      {
+        "icon": "brand:leetcode",
+        "url": "https://leetcode.com/u/raghavashisht13/"
+      },
+      {
+        "icon": "brand:medium",
+        "url": "https://medium.com/@raghavashisht13"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:raghavashisht13@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": false
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "brand:medium",
+        "label": "Read my articles on Medium",
+        "url": "https://medium.com/@raghavashisht13",
+        "style": "filled"
+      },
+      {
+        "icon": "brand:medium",
+        "label": "The Outbox Pattern",
+        "url": "https://medium.com/@raghavashisht13/the-outbox-pattern-204e3f537623",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:medium",
+        "label": "Kafka",
+        "url": "https://medium.com/@raghavashisht13/kafka-c43986692c74",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:medium",
+        "label": "Event-Driven Architecture",
+        "url": "https://medium.com/@raghavashisht13/event-driven-architecture-eda-e45e2c861205",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:medium",
+        "label": "API Gateway: Routing and Load Balancing",
+        "url": "https://medium.com/@raghavashisht13/api-gateway-routing-and-load-balancing-566b35e6ece1",
+        "style": "tonal"
+      }
+    ],
+    "card": false
+  }
+}
